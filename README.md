@@ -123,3 +123,4 @@ By default, logs go to the console; set `LogFile` to redirect them, and use `Res
 Gurobi Optimizer is a commercial product of Gurobi Optimization, LLC. Windows, Python, Java, .NET, and MATLAB are trademarks of their respective owners. Feature availability and licensing terms follow the version and agreement you install.
 
 <!-- m:fa01f2268b -->
+
